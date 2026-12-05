@@ -1,0 +1,9 @@
+{
+  "frames": [
+    {"frame": 1, "objects": [
+      {"name": "character", "kind": "actor", "min": [0, 0, 0], "max": [1, 1, 1]},
+      {"name": "wall", "kind": "obstacle", "min": [1, 0, 0], "max": [2, 1, 1]}
+    ]}
+  ]
+}
+
